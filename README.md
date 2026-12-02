@@ -94,4 +94,4 @@ I designed and built Assist on my own: the voice pipeline, the command parser an
 
 ## Contact
 
-**Zayed Makandar** | [zayedmakandar03@gmail.com](mailto:zayedmakandar03@gmail.com) | [LinkedIn](https://www.linkedin.com/in/zayed-makandar-642536422/) | [Portfolio](https://zayedmakandar.com)
+**Zayed Makandar** | [zayedmakandar03@gmail.com](mailto:zayedmakandar03@gmail.com) | [LinkedIn](https://www.linkedin.com/in/zayed-makandar/) | [Portfolio](https://zayedmakandar.com)
